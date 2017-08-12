@@ -76,3 +76,5 @@ class XyzController extends Controller
 ```
 
 The next step is making a view. We'll create an email view like `emails/welcome.blade.php`
+
+Continue on the [creating e mail views](https://github.com/muratbsts/mail-template/wiki/Creating-e-mail-views)
