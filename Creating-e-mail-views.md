@@ -14,7 +14,7 @@ And `@extend` from configured default template or a custom template.
 
 We can fill the blocks now.
 
-**1. Logo block**
+** 1. Logo block **
 
 ```php
 @section('logo')
@@ -22,7 +22,7 @@ We can fill the blocks now.
 @endsection
 ```
 
-**2. Banner block**
+** 2. Banner block **
 
 Note: Some templates are needed direct url for background usage like campaign, some others are needed `img` and `a` tag. Look at the sample code for both usages.
 
@@ -40,7 +40,7 @@ Note: Some templates are needed direct url for background usage like campaign, s
 @endsection
 ```
 
-**3. Header block
+** 3. Header block **
 
 ```php
 @section('header')
@@ -48,7 +48,7 @@ Note: Some templates are needed direct url for background usage like campaign, s
 @endsection
 ```
 
-**4. Content block
+** 4. Content block **
 
 ```php
 @section('content')
@@ -60,7 +60,7 @@ Note: Some templates are needed direct url for background usage like campaign, s
 @endsection
 ```
 
-**5. Footnote block**
+** 5. Footnote blok **
 
 ```php
 @section('footnote')
